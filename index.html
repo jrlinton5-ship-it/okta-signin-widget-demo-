@@ -58,9 +58,11 @@
       baseUrl: 'https://integrator-1850016.okta.com',
       clientId: '0oa1542fqok2EnO7W698',
       redirectUri: window.location.href.split('?')[0].split('#')[0],
+      useInteractionCodeFlow: false,
       authParams: {
         issuer: 'https://integrator-1850016.okta.com/oauth2/default',
-        scopes: ['openid', 'profile', 'email']
+        scopes: ['openid', 'profile', 'email'],
+        responseType: ['code']
       },
       logo: 'https://ok1static.oktacdn.com/fs/bco/1/fs0bqi6ijsRVLXn7t697',
       logoText: 'Lyncorp Demo Portal',
